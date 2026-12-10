@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">GeoTag Co. In</string>
+    <string name="title_activity_main">GeoTag Co. In</string>
+    <string name="package_name">com.geotag.coin</string>
+    <string name="custom_url_scheme">com.geotag.coin</string>
+</resources>
