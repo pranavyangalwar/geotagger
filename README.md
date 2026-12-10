@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
@@ -73,3 +74,7 @@ bun run preview
 ```
 
 Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+=======
+# geotagger
+🌍 Geotag.co.in is a Nuxt-based application designed to extract precise location metadata (EXIF) from images. Use it to geo-tag your photos and visualize them on an interactive map, turning every picture into a geographical point of interest.
+>>>>>>> cf52adeedebc01aed9e1505c9d34db9b2590b2bb
