@@ -137,6 +137,7 @@
 
 <script setup lang="ts">
 import { ref, onMounted } from 'vue'
+import { useColorMode } from '#imports'
 
 const route = useRoute()
 const colorMode = useColorMode()
