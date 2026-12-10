@@ -18,7 +18,7 @@
         </h1>
 
         <p class="reveal mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-zinc-600 delay-200 dark:text-zinc-300 sm:text-xl">
-          Drag and drop JPEG/PNG images, place a marker on an interactive map, and write GPS coordinates into your photos' EXIF metadata. Perfect for CBSE school projects, photography, and research.
+          Drag and drop images and write precise GPS coordinates into EXIF metadata. 📸 **100% in-browser privacy—your photos never leave your device.** Free, no sign-up, and perfect for local SEO and CBSE projects.
         </p>
 
         <div class="reveal mt-10 flex flex-col items-center justify-center gap-4 delay-300 sm:flex-row">
